@@ -1,0 +1,14 @@
+Objects/
+Listings/
+*.obj
+*.lst
+*.hex
+*.map
+*.m51
+*.lnp
+*.uvgui.*
+*.uvoptx
+*.bak
+*.plg
+*.omf
+.DS_Store
